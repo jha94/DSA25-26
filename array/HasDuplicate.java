@@ -2,8 +2,10 @@ package array;
 
 import java.util.HashSet;
 import java.util.Set;
+
 public class HasDuplicate {
-    public boolean hasDuplicate(int[] nums){
+    public boolean isDuplicate(int[] nums){
+        if(nums.length<2) return false;
         Set<Integer> unique = new HashSet<>();
         for(int num:nums){
             if(unique.contains(num)){
@@ -14,7 +16,7 @@ public class HasDuplicate {
         return false;
     }
     public static void main(String[] args) {
-        HasDuplicate hasDuplicate = new HasDuplicate();
-        System.out.println(hasDuplicate.hasDuplicate(new int[]{1, 2, 3}));
+        HasDuplicate hd = new HasDuplicate();
+        System.out.println(hd.isDuplicate(new int[]{1,2,3,3}));
     }
 }
