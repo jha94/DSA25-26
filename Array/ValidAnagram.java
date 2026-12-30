@@ -9,22 +9,22 @@ public class ValidAnagram {
             return false;
         }
         Map<Character, Integer> map = new HashMap<>();
-        for(char c: s.toCharArray()){
-            map.put(c, map.getOrDefault(c, 0)+1);
+        for(Character charac:s.toCharArray()){
+            map.put(charac, map.getOrDefault(charac, 0)+1);
         }
-        for(char c:t.toCharArray()){
-            if(!map.containsKey(c)){
+        for(Character charac:t.toCharArray()){
+            if(!map.containsKey(charac)){
                 return false;
             }
-            map.put(c, map.get(c)-1);
-            if(map.get(c)==0){
-                map.remove(c);
+            map.put(charac, map.get(charac)-1);
+            if(map.get(charac)==0){
+                map.remove(charac);
             }
         }
         return map.size()==0;
     }
     public static void main(String[] args) {
         ValidAnagram va = new ValidAnagram();
-        System.out.println(va.isAnagram("raccar", "carrace"));
+        System.out.println(va.isAnagram("racecar", "carrace"));
     }
 }

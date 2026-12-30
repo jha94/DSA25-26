@@ -15,7 +15,7 @@ public class CheckDuplicate {
         return false;
     }
     public static void main(String[] args) {
-        int[] nums = {1,2,3};
+        int[] nums = {1,2,3, 3};
         CheckDuplicate check = new CheckDuplicate();
         System.out.println(check.hasDuplcaite(nums));
     }
